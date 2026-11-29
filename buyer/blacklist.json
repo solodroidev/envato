@@ -1518,6 +1518,13 @@
       "dateAdded": "2026-01-27"
     },
     {
+      "applicationId": "com.dramadose.hindidrama",
+      "purchaseUrl": "https://solodroid.net/product/",
+      "itemName": "Your Videos Channel",
+      "isBlocked": true,
+      "dateAdded": "2026-01-28"
+    },
+    {
       "applicationId": "com.drama.turkishdrama",
       "purchaseUrl": "https://solodroid.net/product/",
       "itemName": "Your Videos Channel",
@@ -3616,6 +3623,20 @@
       "itemName": "Avchats - Tamil Android App Admin Panel",
       "isBlocked": true,
       "dateAdded": "2026-11-25"
+    },
+    {
+      "applicationId": "com.peliculacompleta.espanolas",
+      "purchaseUrl": "https://solodroid.net/product/your-videos-channel/",
+      "itemName": "Your Videos Channel",
+      "isBlocked": true,
+      "dateAdded": "2026-11-29"
+    },
+    {
+      "applicationId": "com.livewallpapers.GirlyWallpaperAesthetic",
+      "purchaseUrl": "https://solodroid.net/product/material-wallpaper/",
+      "itemName": "Material Wallpaper",
+      "isBlocked": true,
+      "dateAdded": "2026-11-30"
     }
   ]
 }
