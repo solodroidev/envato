@@ -909,6 +909,13 @@
       "dateAdded": "2025-10-04"
     },
     {
+      "applicationId": "com.themado.kayo",
+      "purchaseUrl": "https://solodroid.net/product/android-news-app/",
+      "itemName": "Android News App",
+      "isBlocked": true,
+      "dateAdded": "2025-10-05"
+    },
+    {
       "applicationId": "app.upmusic.itatiaia",
       "purchaseUrl": "https://solodroid.net/product/your-radio-app-single-station/",
       "itemName": "Your Radio App (Single Station)",
@@ -921,6 +928,13 @@
       "itemName": "WebDroidX - Android WebView App with Admin Panel",
       "isBlocked": true,
       "dateAdded": "2025-10-07"
+    },
+    {
+      "applicationId": "com.themado.meda",
+      "purchaseUrl": "https://solodroid.net/product/android-news-app/",
+      "itemName": "Android News App",
+      "isBlocked": true,
+      "dateAdded": "2025-10-09"
     },
     {
       "applicationId": "crevvs.dinoappsbrasil.com",
@@ -1159,6 +1173,13 @@
       "itemName": "Your Videos Channel",
       "isBlocked": true,
       "dateAdded": "2025-11-11"
+    },
+    {
+      "applicationId": "com.lugostudio.animewallpaper",
+      "purchaseUrl": "https://solodroid.net/product/wallhub-github-wallpaper-app-github-api/",
+      "itemName": "WallHub - GitHub Wallpaper App - GitHub API",
+      "isBlocked": true,
+      "dateAdded": "2025-11-12"
     },
     {
       "applicationId": "com.app.mobaryatliveappmobaryatliveapkapp",
@@ -1532,6 +1553,13 @@
       "dateAdded": "2026-01-29"
     },
     {
+      "applicationId": "com.zemapro.max",
+      "purchaseUrl": "https://solodroid.net/product/android-news-app/",
+      "itemName": "Android News App",
+      "isBlocked": true,
+      "dateAdded": "2026-01-30"
+    },
+    {
       "applicationId": "tbco.studiodlzgames.com",
       "purchaseUrl": "https://solodroid.net/product/webdroidx-android-webview-app-with-admin-panel/",
       "itemName": "WebDroidX - Android WebView App with Admin Panel",
@@ -1549,6 +1577,13 @@
       "applicationId": "mwdt.studiodlzgames.com",
       "purchaseUrl": "https://solodroid.net/product/webdroidx-android-webview-app-with-admin-panel/",
       "itemName": "WebDroidX - Android WebView App with Admin Panel",
+      "isBlocked": true,
+      "dateAdded": "2026-02-03"
+    },
+    {
+      "applicationId": "com.mado.plus",
+      "purchaseUrl": "https://solodroid.net/product/android-news-app/",
+      "itemName": "Android News App",
       "isBlocked": true,
       "dateAdded": "2026-02-03"
     },
@@ -1593,6 +1628,27 @@
       "itemName": "Your Radio App (Single Station)",
       "isBlocked": true,
       "dateAdded": "2026-02-18"
+    },
+    {
+      "applicationId": "com.lucy.pro",
+      "purchaseUrl": "https://solodroid.net/product/android-news-app/",
+      "itemName": "Android News App",
+      "isBlocked": true,
+      "dateAdded": "2026-02-19"
+    },
+    {
+      "applicationId": "com.walta.pro",
+      "purchaseUrl": "https://solodroid.net/product/android-news-app/",
+      "itemName": "Android News App",
+      "isBlocked": true,
+      "dateAdded": "2026-02-21"
+    },
+    {
+      "applicationId": "com.zega.pro",
+      "purchaseUrl": "https://solodroid.net/product/android-news-app/",
+      "itemName": "Android News App",
+      "isBlocked": true,
+      "dateAdded": "2026-02-21"
     },
     {
       "applicationId": "com.app.deshpulse",
@@ -1787,6 +1843,20 @@
       "applicationId": "com.targetupdev.allahwallpaperhd4k",
       "purchaseUrl": "https://solodroid.net/product/material-wallpaper/",
       "itemName": "Material Wallpaper",
+      "isBlocked": true,
+      "dateAdded": "2026-03-19"
+    },
+    {
+      "applicationId": "com.doro.doro",
+      "purchaseUrl": "https://solodroid.net/product/android-news-app/",
+      "itemName": "Android News App",
+      "isBlocked": true,
+      "dateAdded": "2026-03-19"
+    },
+    {
+      "applicationId": "com.mark.pro",
+      "purchaseUrl": "https://solodroid.net/product/android-news-app/",
+      "itemName": "Android News App",
       "isBlocked": true,
       "dateAdded": "2026-03-19"
     },
@@ -1994,6 +2064,13 @@
       "dateAdded": "2026-04-29"
     },
     {
+      "applicationId": "com.odaa.semirdizer",
+      "purchaseUrl": "https://solodroid.net/product/android-news-app/",
+      "itemName": "Android News App",
+      "isBlocked": true,
+      "dateAdded": "2026-04-30"
+    },
+    {
       "applicationId": "com.wallify.space",
       "purchaseUrl": "https://solodroid.net/product/material-wallpaper/",
       "itemName": "Material Wallpaper",
@@ -2041,6 +2118,13 @@
       "itemName": "Material Wallpaper",
       "isBlocked": true,
       "dateAdded": "2026-05-02"
+    },
+    {
+      "applicationId": "com.zemax.xamez",
+      "purchaseUrl": "https://solodroid.net/product/android-news-app/",
+      "itemName": "Android News App",
+      "isBlocked": true,
+      "dateAdded": "2026-05-03"
     },
     {
       "applicationId": "com.wallify.sunset",
@@ -2634,6 +2718,13 @@
       "applicationId": "com.papadroid.sakurawallpapercartoon",
       "purchaseUrl": "https://solodroid.net/product/material-wallpaper/",
       "itemName": "Material Wallpaper - Premium Mode",
+      "isBlocked": true,
+      "dateAdded": "2026-07-27"
+    },
+    {
+      "applicationId": "com.arwa4k.livewallpaper",
+      "purchaseUrl": "https://solodroid.net/product/material-wallpaper/",
+      "itemName": "Material Wallpaper",
       "isBlocked": true,
       "dateAdded": "2026-07-27"
     },
@@ -3268,6 +3359,13 @@
       "dateAdded": "2026-10-03"
     },
     {
+      "applicationId": "com.WomenQuotesImages.DailyWishes",
+      "purchaseUrl": "https://solodroid.net/product/material-wallpaper/",
+      "itemName": "Material Wallpaper",
+      "isBlocked": true,
+      "dateAdded": "2026-10-03"
+    },
+    {
       "applicationId": "com.mk1.TheHolyBookofMormon",
       "purchaseUrl": "https://solodroid.net/product/",
       "itemName": "",
@@ -3630,6 +3728,13 @@
       "itemName": "Your Videos Channel",
       "isBlocked": true,
       "dateAdded": "2026-11-29"
+    },
+    {
+      "applicationId": "com.newbackground.sportcarwallpaper4khd",
+      "purchaseUrl": "https://solodroid.net/product/material-wallpaper/",
+      "itemName": "Material Wallpaper",
+      "isBlocked": true,
+      "dateAdded": "2026-12-04"
     }
   ]
 }
