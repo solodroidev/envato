@@ -1378,6 +1378,13 @@
       "dateAdded": "2025-12-15"
     },
     {
+      "applicationId": "com.app.animewallpaperlive4k",
+      "purchaseUrl": "https://solodroid.net/product/material-wallpaper/",
+      "itemName": "Material Wallpaper",
+      "isBlocked": true,
+      "dateAdded": "2025-12-18"
+    },
+    {
       "applicationId": "com.bacos.bacos",
       "purchaseUrl": "https://solodroid.net/product/android-news-app/",
       "itemName": "Android News App",
@@ -1467,6 +1474,13 @@
       "itemName": "WebDroidX - Android WebView App with Admin Panel",
       "isBlocked": true,
       "dateAdded": "2026-01-07"
+    },
+    {
+      "applicationId": "com.pttsoft.animewallpaper",
+      "purchaseUrl": "https://solodroid.net/product/material-wallpaper/",
+      "itemName": "Material Wallpaper",
+      "isBlocked": true,
+      "dateAdded": "2026-01-10"
     },
     {
       "applicationId": "danitech.appethio.com",
@@ -1812,6 +1826,13 @@
       "dateAdded": "2026-03-04"
     },
     {
+      "applicationId": "com.animewallpapers.saru",
+      "purchaseUrl": "https://solodroid.net/product/material-wallpaper/",
+      "itemName": "Material Wallpaper",
+      "isBlocked": true,
+      "dateAdded": "2026-03-04"
+    },
+    {
       "applicationId": "com.app.Orientalfeed",
       "purchaseUrl": "https://solodroid.net/product/android-news-app/",
       "itemName": "Android News App",
@@ -1866,6 +1887,13 @@
       "itemName": "WebDroidX - Android WebView App with Admin Panel",
       "isBlocked": true,
       "dateAdded": "2026-03-09"
+    },
+    {
+      "applicationId": "com.wallpaper.saru",
+      "purchaseUrl": "https://solodroid.net/product/material-wallpaper/",
+      "itemName": "Material Wallpaper",
+      "isBlocked": true,
+      "dateAdded": "2026-03-10"
     },
     {
       "applicationId": "gecvdrp.brcstudiobr.com",
@@ -2781,6 +2809,13 @@
       "applicationId": "com.furii.tech",
       "purchaseUrl": "https://solodroid.net/product/android-news-app/",
       "itemName": "Android News App",
+      "isBlocked": true,
+      "dateAdded": "2026-07-24"
+    },
+    {
+      "applicationId": "com.FullHD4KWallpapers.AnimeWallpapers4KHD",
+      "purchaseUrl": "https://solodroid.net/product/material-wallpaper/",
+      "itemName": "Material Wallpaper",
       "isBlocked": true,
       "dateAdded": "2026-07-24"
     },
