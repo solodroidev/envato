@@ -125,6 +125,13 @@
       "dateAdded": "2025-07-06"
     },
     {
+      "applicationId": "com.wallpapers.ansari",
+      "purchaseUrl": "https://solodroid.net/product/material-wallpaper/",
+      "itemName": "Material Wallpaper",
+      "isBlocked": true,
+      "dateAdded": "2025-07-06"
+    },
+    {
       "applicationId": "com.appsdeveloper.purplewallpaper",
       "purchaseUrl": "https://solodroid.net/product/material-wallpaper/",
       "itemName": "Material Wallpaper",
@@ -545,6 +552,13 @@
       "dateAdded": "2025-08-31"
     },
     {
+      "applicationId": "com.oxowallpaper.app",
+      "purchaseUrl": "https://solodroid.net/product/material-wallpaper/",
+      "itemName": "Material Wallpaper",
+      "isBlocked": true,
+      "dateAdded": "2025-09-02"
+    },
+    {
       "applicationId": "mxmob.dsecappsbrasil.com",
       "purchaseUrl": "https://solodroid.net/product/webdroidx-android-webview-app-with-admin-panel/",
       "itemName": "WebDroidX - Android WebView App with Admin Panel",
@@ -811,6 +825,13 @@
       "dateAdded": "2025-09-23"
     },
     {
+      "applicationId": "com.nesruet.hagere",
+      "purchaseUrl": "https://solodroid.net/product/android-news-app/",
+      "itemName": "Android News App",
+      "isBlocked": true,
+      "dateAdded": "2025-09-23"
+    },
+    {
       "applicationId": "com.ethiotip.nibtech",
       "purchaseUrl": "https://solodroid.net/product/android-news-app/",
       "itemName": "Android News App",
@@ -1070,6 +1091,13 @@
       "dateAdded": "2025-10-31"
     },
     {
+      "applicationId": "com.sheger.sheger",
+      "purchaseUrl": "https://solodroid.net/product/android-news-app/",
+      "itemName": "Android News App",
+      "isBlocked": true,
+      "dateAdded": "2025-11-02"
+    },
+    {
       "applicationId": "com.app.geda_tech",
       "purchaseUrl": "https://solodroid.net/product/android-news-app/",
       "itemName": "Android News App",
@@ -1140,6 +1168,13 @@
       "dateAdded": "2025-11-08"
     },
     {
+      "applicationId": "com.adwa.adwa",
+      "purchaseUrl": "https://solodroid.net/product/android-news-app/",
+      "itemName": "Android News App",
+      "isBlocked": true,
+      "dateAdded": "2025-11-10"
+    },
+    {
       "applicationId": "com.app.jalo_tech_tips",
       "purchaseUrl": "https://solodroid.net/product/android-news-app/",
       "itemName": "Android News App",
@@ -1182,11 +1217,25 @@
       "dateAdded": "2025-11-12"
     },
     {
+      "applicationId": "com.sofa.sofa",
+      "purchaseUrl": "https://solodroid.net/product/android-news-app/",
+      "itemName": "Android News App",
+      "isBlocked": true,
+      "dateAdded": "2025-11-13"
+    },
+    {
       "applicationId": "com.app.mobaryatliveappmobaryatliveapkapp",
       "purchaseUrl": "https://solodroid.net/product/android-news-app/",
       "itemName": "Android News App",
       "isBlocked": true,
       "dateAdded": "2025-11-14"
+    },
+    {
+      "applicationId": "com.forma.forma",
+      "purchaseUrl": "https://solodroid.net/product/android-news-app/",
+      "itemName": "Android News App",
+      "isBlocked": true,
+      "dateAdded": "2025-11-17"
     },
     {
       "applicationId": "bngod.dinoappsbrasil.com",
@@ -1217,9 +1266,30 @@
       "dateAdded": "2025-11-25"
     },
     {
+      "applicationId": "com.agnot.agnot",
+      "purchaseUrl": "https://solodroid.net/product/android-news-app/",
+      "itemName": "Android News App",
+      "isBlocked": true,
+      "dateAdded": "2025-11-25"
+    },
+    {
       "applicationId": "gtob.dinoappsbrasil.com",
       "purchaseUrl": "https://solodroid.net/product/webdroidx-android-webview-app-with-admin-panel/",
       "itemName": "WebDroidX - Android WebView App with Admin Panel",
+      "isBlocked": true,
+      "dateAdded": "2025-11-27"
+    },
+    {
+      "applicationId": "com.app.ahadupro",
+      "purchaseUrl": "https://solodroid.net/product/android-news-app/",
+      "itemName": "Android News App",
+      "isBlocked": true,
+      "dateAdded": "2025-11-27"
+    },
+    {
+      "applicationId": "com.app.habeshapro",
+      "purchaseUrl": "https://solodroid.net/product/android-news-app/",
+      "itemName": "Android News App",
       "isBlocked": true,
       "dateAdded": "2025-11-27"
     },
@@ -1306,6 +1376,20 @@
       "itemName": "WebDroid - Android WebView App",
       "isBlocked": true,
       "dateAdded": "2025-12-15"
+    },
+    {
+      "applicationId": "com.bacos.bacos",
+      "purchaseUrl": "https://solodroid.net/product/android-news-app/",
+      "itemName": "Android News App",
+      "isBlocked": true,
+      "dateAdded": "2025-12-21"
+    },
+    {
+      "applicationId": "com.app.abolpro",
+      "purchaseUrl": "https://solodroid.net/product/android-news-app/",
+      "itemName": "Android News App",
+      "isBlocked": true,
+      "dateAdded": "2025-12-22"
     },
     {
       "applicationId": "com.pkdrama.pakistanidrama",
@@ -1553,7 +1637,7 @@
       "dateAdded": "2026-01-29"
     },
     {
-      "applicationId": "com.zemapro.max",
+      "applicationId": "com.bemado.bemado",
       "purchaseUrl": "https://solodroid.net/product/android-news-app/",
       "itemName": "Android News App",
       "isBlocked": true,
@@ -1623,6 +1707,13 @@
       "dateAdded": "2026-02-11"
     },
     {
+      "applicationId": "com.app.nebiltech",
+      "purchaseUrl": "https://solodroid.net/product/android-news-app/",
+      "itemName": "Android News App",
+      "isBlocked": true,
+      "dateAdded": "2026-02-13"
+    },
+    {
       "applicationId": "app.radionuevavida.zarvex",
       "purchaseUrl": "https://solodroid.net/product/your-radio-app-single-station/",
       "itemName": "Your Radio App (Single Station)",
@@ -1635,13 +1726,6 @@
       "itemName": "Android News App",
       "isBlocked": true,
       "dateAdded": "2026-02-19"
-    },
-    {
-      "applicationId": "com.walta.pro",
-      "purchaseUrl": "https://solodroid.net/product/android-news-app/",
-      "itemName": "Android News App",
-      "isBlocked": true,
-      "dateAdded": "2026-02-21"
     },
     {
       "applicationId": "com.zega.pro",
@@ -1840,6 +1924,13 @@
       "dateAdded": "2026-03-17"
     },
     {
+      "applicationId": "com.aitechnews.amansayyad",
+      "purchaseUrl": "https://solodroid.net/product/material-wallpaper/",
+      "itemName": "Material Wallpaper",
+      "isBlocked": true,
+      "dateAdded": "2026-03-18"
+    },
+    {
       "applicationId": "com.targetupdev.allahwallpaperhd4k",
       "purchaseUrl": "https://solodroid.net/product/material-wallpaper/",
       "itemName": "Material Wallpaper",
@@ -1927,6 +2018,13 @@
       "applicationId": "fsn.studiodlzgames.com",
       "purchaseUrl": "https://solodroid.net/product/webdroidx-android-webview-app-with-admin-panel/",
       "itemName": "WebDroidX - Android WebView App with Admin Panel",
+      "isBlocked": true,
+      "dateAdded": "2026-03-31"
+    },
+    {
+      "applicationId": "com.aidaily.aitechnews",
+      "purchaseUrl": "https://solodroid.net/product/material-wallpaper/",
+      "itemName": "Material Wallpaper",
       "isBlocked": true,
       "dateAdded": "2026-03-31"
     },
@@ -2081,6 +2179,13 @@
       "applicationId": "com.wallify.spacewall",
       "purchaseUrl": "https://solodroid.net/product/material-wallpaper/",
       "itemName": "Material Wallpaper",
+      "isBlocked": true,
+      "dateAdded": "2026-05-01"
+    },
+    {
+      "applicationId": "com.godana.bynesru",
+      "purchaseUrl": "https://solodroid.net/product/android-news-app/",
+      "itemName": "Android News App",
       "isBlocked": true,
       "dateAdded": "2026-05-01"
     },
