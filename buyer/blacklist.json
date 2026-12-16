@@ -2,7 +2,7 @@
   "defaultConfig": {
     "title": "License Verification Required",
     "message": "This app failed to verify a valid license and has been disabled.<br><br>This may occur because the app is using an invalid or unlicensed copy of the source code, or because the same license has been used for more than one published application, which is not permitted under the licensing terms.<br><br>Please ensure you are using an official, valid license and that each published application has its own dedicated license.<br><br>If you believe this is an error, please click the button below to submit a verification request.",
-    "appealFormUrl": "https://forms.gle/Cpb9yA8W8MZri1R78"
+    "appealFormUrl": "https://solodroid.net/blacklist-removal/?applicationId=com.newbackground.sportcarwallpaper4khd"
   },
   "blacklistData": [
     {
@@ -1098,6 +1098,13 @@
       "dateAdded": "2025-11-02"
     },
     {
+      "applicationId": "com.english.films",
+      "purchaseUrl": "https://solodroid.net/product/",
+      "itemName": "Your Videos Channel",
+      "isBlocked": true,
+      "dateAdded": "2025-11-04"
+    },
+    {
       "applicationId": "com.app.geda_tech",
       "purchaseUrl": "https://solodroid.net/product/android-news-app/",
       "itemName": "Android News App",
@@ -1220,6 +1227,13 @@
       "applicationId": "com.sofa.sofa",
       "purchaseUrl": "https://solodroid.net/product/android-news-app/",
       "itemName": "Android News App",
+      "isBlocked": true,
+      "dateAdded": "2025-11-13"
+    },
+    {
+      "applicationId": "com.movie.hollywood",
+      "purchaseUrl": "https://solodroid.net/product/",
+      "itemName": "Your Videos Channel",
       "isBlocked": true,
       "dateAdded": "2025-11-13"
     },
@@ -1686,6 +1700,20 @@
       "dateAdded": "2026-02-08"
     },
     {
+      "applicationId": "com.kdrama.dramasflix",
+      "purchaseUrl": "https://solodroid.net/product/",
+      "itemName": "Your Videos Channel",
+      "isBlocked": true,
+      "dateAdded": "2026-02-09"
+    },
+    {
+      "applicationId": "com.dramafun.kdrama",
+      "purchaseUrl": "https://solodroid.net/product/",
+      "itemName": "Your Videos Channel",
+      "isBlocked": true,
+      "dateAdded": "2026-02-09"
+    },
+    {
       "applicationId": "com.radio0104.radio",
       "purchaseUrl": "https://solodroid.net/product/your-radio-app-single-station/",
       "itemName": "Your Radio App (Single Station)",
@@ -1934,6 +1962,13 @@
       "applicationId": "com.aitechnews.amansayyad",
       "purchaseUrl": "https://solodroid.net/product/material-wallpaper/",
       "itemName": "Material Wallpaper",
+      "isBlocked": true,
+      "dateAdded": "2026-03-18"
+    },
+    {
+      "applicationId": "com.koreandrama.kdramaenglish",
+      "purchaseUrl": "https://solodroid.net/product/",
+      "itemName": "Your Videos Channel",
       "isBlocked": true,
       "dateAdded": "2026-03-18"
     },
@@ -2351,9 +2386,30 @@
       "dateAdded": "2026-05-09"
     },
     {
+      "applicationId": "com.spanishmovies.espanol",
+      "purchaseUrl": "https://solodroid.net/product/",
+      "itemName": "Your Videos Channel",
+      "isBlocked": true,
+      "dateAdded": "2026-05-09"
+    },
+    {
+      "applicationId": "com.action.hindimovie",
+      "purchaseUrl": "https://solodroid.net/product/",
+      "itemName": "Your Videos Channel",
+      "isBlocked": true,
+      "dateAdded": "2026-05-09"
+    },
+    {
       "applicationId": "com.newtechone.muslim",
       "purchaseUrl": "https://solodroid.net/product/",
       "itemName": "",
+      "isBlocked": true,
+      "dateAdded": "2026-05-09"
+    },
+    {
+      "applicationId": "com.terror.pelicuals",
+      "purchaseUrl": "https://solodroid.net/product/",
+      "itemName": "Your Videos Channel",
       "isBlocked": true,
       "dateAdded": "2026-05-09"
     },
@@ -2391,6 +2447,13 @@
       "itemName": "Material Wallpaper",
       "isBlocked": true,
       "dateAdded": "2026-05-18"
+    },
+    {
+      "applicationId": "com.chinese.movieshindi",
+      "purchaseUrl": "https://solodroid.net/product/",
+      "itemName": "Your Videos Channel",
+      "isBlocked": true,
+      "dateAdded": "2026-05-21"
     },
     {
       "applicationId": "app.ipda.rj",
@@ -2466,6 +2529,13 @@
       "applicationId": "com.premium.officialmonasdiary",
       "purchaseUrl": "https://solodroid.net/product/material-wallpaper/",
       "itemName": "Material Wallpaper",
+      "isBlocked": true,
+      "dateAdded": "2026-06-01"
+    },
+    {
+      "applicationId": "com.doramascoreanos.kdramaenespanol",
+      "purchaseUrl": "https://solodroid.net/product/",
+      "itemName": "Your Videos Channel",
       "isBlocked": true,
       "dateAdded": "2026-06-01"
     },
@@ -3149,6 +3219,13 @@
       "dateAdded": "2026-08-21"
     },
     {
+      "applicationId": "com.ayan.tips",
+      "purchaseUrl": "https://solodroid.net/product/android-news-app/",
+      "itemName": "Android News App",
+      "isBlocked": true,
+      "dateAdded": "2026-08-22"
+    },
+    {
       "applicationId": "com.educationalguru.accountingnotes",
       "purchaseUrl": "https://solodroid.net/product/android-ebook-app/",
       "itemName": "Android Ebook App",
@@ -3709,6 +3786,13 @@
       "dateAdded": "2026-11-01"
     },
     {
+      "applicationId": "ijaf.afrotips.com",
+      "purchaseUrl": "https://solodroid.net/product/android-news-app/",
+      "itemName": "Android News App",
+      "isBlocked": true,
+      "dateAdded": "2026-11-02"
+    },
+    {
       "applicationId": "com.aes.news",
       "purchaseUrl": "https://solodroid.net/product/android-news-app/",
       "itemName": "Android News App",
@@ -3742,6 +3826,27 @@
       "itemName": "",
       "isBlocked": true,
       "dateAdded": "2026-11-03"
+    },
+    {
+      "applicationId": "eblan.dambalhdpress.com",
+      "purchaseUrl": "https://solodroid.net/product/android-news-app/",
+      "itemName": "Android News App",
+      "isBlocked": true,
+      "dateAdded": "2026-11-06"
+    },
+    {
+      "applicationId": "com.erilingo.hemen",
+      "purchaseUrl": "https://solodroid.net/product/android-news-app/",
+      "itemName": "Android News App",
+      "isBlocked": true,
+      "dateAdded": "2026-11-07"
+    },
+    {
+      "applicationId": "com.erilingo.elnatan",
+      "purchaseUrl": "https://solodroid.net/product/android-news-app/",
+      "itemName": "Android News App",
+      "isBlocked": true,
+      "dateAdded": "2026-11-07"
     },
     {
       "applicationId": "com.thewallmad.claude_demo",
@@ -3847,6 +3952,13 @@
       "itemName": "Your Videos Channel",
       "isBlocked": true,
       "dateAdded": "2026-11-29"
+    },
+    {
+      "applicationId": "com.newbackground.sportcarwallpaper4khd",
+      "purchaseUrl": "https://solodroid.net/product/material-wallpaper/",
+      "itemName": "Material Wallpaper",
+      "isBlocked": true,
+      "dateAdded": "2026-12-04"
     }
   ]
 }
